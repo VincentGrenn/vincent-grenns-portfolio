@@ -1,5 +1,5 @@
 import ProjectCard from "../components/ProjectCard";
-import projects from "../projects";
+import projects from "../data/projects";
 
 function Work() {
   return (
