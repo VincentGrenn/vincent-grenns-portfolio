@@ -1,11 +1,12 @@
 import { useState } from "react";
+import Hero from "../components/Hero";
 
 function Home() {
     const [clicks, setClicks] = useState(0);
 
     return (
         <div className="p-8">
-            <img src="images/react.svg" className="w-40 rounded-medium" />
+            <Hero />
             <h1 className="text-5xl font-bold">Vincent Grenn</h1>
             <button onClick={() => setClicks(clicks + 1)}>
                 Clicked {clicks} times
