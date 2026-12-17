@@ -7,6 +7,7 @@ function Home() {
     return (
         <div className="p-8">
             <Hero />
+            
             <h1 className="text-5xl font-bold">Vincent Grenn</h1>
             <button onClick={() => setClicks(clicks + 1)}>
                 Clicked {clicks} times
